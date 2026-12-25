@@ -1,0 +1,1 @@
+React frontend for FindIt. Configure `.env` using `.env.example`, then run `npm install` and `npm run dev`.
